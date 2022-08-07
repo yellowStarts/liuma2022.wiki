@@ -4,4 +4,4 @@
 
 ## 文集
 
-- [Go 语言简明教程](./go-language-concise-course/post.md)come to the liuma2022 wiki!
+- [Go 语言简明教程](./go-language-concise-course/post.md)
